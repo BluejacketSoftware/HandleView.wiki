@@ -1,4 +1,3 @@
-## Getting Started - Demo
 It's easy to get started with the demo by either cloning this repo or simply downloading it to your hard drive.  From there, simply navigate to the Dev folder and start the HandleView.Demo Access database.
 
 *NOTE: You can safely ignore warnings about missing references to [RubberDuck]("https://rubberduckvba.com/") as this is a development time only addin (although you won't be able to compile the demo without it).*

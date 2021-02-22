@@ -1,4 +1,3 @@
-## Controllers
 Controllers are VBA classes that are the conductors of the orchestra in xHV.  They invoke Services to manage the flow of data into and out of Models, and they are responsible for building Views.  
 
 Controllers know nothing of how a Service does it's work, nor does it care which service does it.  Controllers are programmed to use interfaces to hand off work to Services.  Any Service that implements the required Interface is all the Controller needs to do it's job.

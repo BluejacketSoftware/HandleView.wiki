@@ -1,4 +1,3 @@
-## Views
 Views are comprised of components.  A Component is comprised of an XML (almost html) template that resides on disk.  Views can contain any number of components that are all assembled to create the view.
 
 Views can contain javascript but only that which is necessary for display and validation.  Views can contain CSS.  Bootstrap4 is the primary CSS library used by xHV.

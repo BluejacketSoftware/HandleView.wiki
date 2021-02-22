@@ -1,4 +1,3 @@
-## Models
 In xHV, a model is simply an object that knows about database entities and contians enough logic to implement business rules about those entities.
 
 For example, in the demo, there is only one model: `DemoClientModel.cls`.
