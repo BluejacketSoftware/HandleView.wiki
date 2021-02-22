@@ -13,4 +13,4 @@ Views have the following conventions:
 - They can imbed or refer to custom CSS located in the same directory
 - Views that can be reused elsewhere in the app are placed in the app/views/Shared/{ViewName} directory
 
-Views requre [specific xHV tags](Special%20xHV%20Tags.md) that xHV can find during the Interpolation phase to mark locations where the Controller should insert css, javascript, event handlers, etc.
+Views requre [specific xHV tags](Special%20xHV%20Tags) that xHV can find during the Interpolation phase to mark locations where the Controller should insert css, javascript, event handlers, etc.
