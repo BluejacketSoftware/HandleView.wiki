@@ -1,5 +1,3 @@
-# HandleView
-
 ## Getting Started - Demo
 It's easy to get started with the demo by either cloning this repo or simply downloading it to your hard drive.  From there, simply navigate to the Dev folder and start the HandleView.Demo Access database.
 
