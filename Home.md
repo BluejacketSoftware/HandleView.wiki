@@ -20,4 +20,4 @@ This demo app will evolve as more features are added but for now, it demonstrate
 - ...
 
 
-[Learn about the HandleView Architecture](1%20-%20HandleView%20Architecture.md)
+[Learn about the HandleView Architecture](1---HandleView%20Architecture.md)
