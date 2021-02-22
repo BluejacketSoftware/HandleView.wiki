@@ -2,7 +2,7 @@ It's easy to get started with the demo by either cloning this repo or simply dow
 
 *NOTE: You can safely ignore warnings about missing references to [RubberDuck]("https://rubberduckvba.com/") as this is a development time only addin (although you won't be able to compile the demo without it).*
 
-Once the demo opens, simply double-click the App form listed in the Navigation pane to launch the user interface.  It will start up, fetch css and js and render the demo page - sparse though it may be.
+Once the demo opens, simply click the Enable Content button.  It will start up, fetch css and js and render the demo page - sparse though it may be.
 
 You can use the Navigation buttons at the top to navigate to various pages in the demo and try out the features.
 
