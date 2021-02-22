@@ -11,10 +11,10 @@ There are several other classes involved with plumbing such as
 - Routing
 - Rendering
 
-[Read more about Models](Models.md)  
-[Learn how Services work](Services.md)  
-[Understand Controllers](Controllers.md)  
-[Intro to Views](Views.md)
+[Read more about Models](Models)  
+[Learn how Services work](Services)  
+[Understand Controllers](Controllers)  
+[Intro to Views](Views)
 
 
 
