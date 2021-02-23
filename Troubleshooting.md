@@ -1,5 +1,5 @@
 # Issues and Workarounds
-## ActiveX elements blocked when trying to run Handleview
+## ActiveX elements blocked when trying to run HandleView
 This is because the WebBrowser control is being blocked from running ActiveX controls as a security measure.  The work around for it is to add the following registry keys:
 
 ```
